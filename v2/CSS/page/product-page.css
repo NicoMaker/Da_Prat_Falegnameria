@@ -1,0 +1,21 @@
+/* ============================================================
+   product-page.css — FILE INDICE
+   Stili della pagina di dettaglio prodotto (gallery, info, breadcrumb, responsive).
+   Questo file importa, NELLO STESSO ORDINE ORIGINALE, tutti i
+   componenti in cui 'product-page.css' e' stato suddiviso per funzionalita.
+   Non serve modificare gli HTML: il link a questo file continua a
+   funzionare esattamente come prima.
+   ============================================================ */
+
+@import url("product-page/layout/container-card.css");
+@import url("product-page/gallery/gallery-slider-frecce.css");
+@import url("product-page/slider/slider-dots.css");
+@import url("product-page/info/info-prodotto-descrizione.css");
+@import url("product-page/navigazione/back-button.css");
+@import url("product-page/responsive/responsive-base.css");
+@import url("product-page/responsive/touch-devices-fix.css");
+@import url("product-page/slider/slider-nav-override.css");
+@import url("product-page/responsive/responsive-completo.css");
+@import url("product-page/navigazione/breadcrumb-dropdown.css");
+@import url("product-page/slider/slider-alternativo.css");
+@import url("product-page/responsive/mobile-fix.css");
