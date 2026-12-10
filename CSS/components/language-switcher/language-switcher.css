@@ -124,3 +124,16 @@ body {
 iframe.skiptranslate {
   display: none !important;
 }
+
+/* Su mobile il footer lascia spazio sotto e ai lati del copyright, così il
+   selettore IT / EN e i pulsanti flottanti non coprono il testo.
+   Sta qui perché questo file è caricato dalle pagine con il selettore. */
+@media (max-width: 899px) {
+  footer .footer-bottom {
+    padding-bottom: 64px;
+  }
+
+  footer .footer-bottom p {
+    padding: 0 72px;
+  }
+}
